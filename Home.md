@@ -12,7 +12,7 @@
 | 뷰 | Method | 기능 | URL |
 | ----- | ---- | ---- | ---- |
 | Splash | POST | [uuid 전송해서 가입 / 로그인](https://github.com/Soptkathon-27th-nalul/nalul-Server-release/wiki/uuid-%EC%A0%84%EC%86%A1%ED%95%B4%EC%84%9C-%EA%B0%80%EC%9E%85---%EB%A1%9C%EA%B7%B8%EC%9D%B8) | /user| 
-| Splash | PUT | [약관 동의]() | /agreement| 
+| Splash | PUT | [약관 동의](https://github.com/Soptkathon-27th-nalul/nalul-Server-release/wiki/%EC%95%BD%EA%B4%80-%EB%8F%99%EC%9D%98) | /agreement| 
 | Main | GET | [9개 셔플 사진 받기]() | /main| 
 | Album | GET | [부위 전체 게시물 받기]() | /album/:category| 
 | Post | GET | [새 게시글 질문 받기]() | /post/:category | 
