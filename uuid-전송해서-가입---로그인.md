@@ -9,14 +9,14 @@
 
 ```JSON
 {
-    "Content-Type":"application/json",
+    "Content-Type":"application/json"
 }
 ```
 ## ↗️ Request Body
 
 ```JSON
 {
-    "uuid":"39048634",
+    "uuid":"39048634"
 }
 ```
 
@@ -44,7 +44,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "회원가입 성공",
+    "message": "로그인 성공",
     "data": {
         "isMember": 0,
         "accessToken": "adgjyweotih",
