@@ -35,8 +35,8 @@
     "message": "로그인 성공",
     "data": {
         "isMember": 1,
-        "accessToken": "adgjyweotih",
-        "refreshToken": "rhwhqawtasd"
+        "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE2MTY3NDI5MjcsImV4cCI6MTYxNzM0NzcyNywiaXNzIjoibmFsdWwifQ.jOCfYjMsYc-pMv_F54lEbvtBYhpc8ypYw3jckTzad8c",
+        "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE2MTY3NDI5MjcsImV4cCI6MTYxNzM0NzcyNywiaXNzIjoibmFsdWwifQ.jOCfYjMsYc-pMv_F54lEbvtBYhpc8ypYw3jckTzad8c"
     }
 }
 ```
@@ -47,8 +47,8 @@
     "message": "로그인 성공",
     "data": {
         "isMember": 0,
-        "accessToken": "adgjyweotih",
-        "refreshToken": "rhwhqawtasd"
+        "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE2MTY3NDI5NjIsImV4cCI6MTYxNzM0Nzc2MiwiaXNzIjoibmFsdWwifQ.u2rb_nFjYZqf1J1umH8BfaCTZiH9D3ihw6kDN4IKbFY",
+        "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE2MTY3NDI5NjIsImV4cCI6MTYxNzM0Nzc2MiwiaXNzIjoibmFsdWwifQ.u2rb_nFjYZqf1J1umH8BfaCTZiH9D3ihw6kDN4IKbFY"
     }
 }
 ```
