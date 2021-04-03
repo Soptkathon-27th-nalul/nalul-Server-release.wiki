@@ -20,6 +20,6 @@ uuid 전송해서 가입 / 로그인
 | Main | GET | [9개 셔플 사진 받기]() | /main| 
 | Album | GET | [부위 전체 게시물 받기]() | /album/:category| 
 | Post | GET | [새 게시글 질문 받기]() | /post/:category | 
-| Post | POST | [새 게시글 작성하기]() | /post/:category | 
+| Post | POST | [새 게시글 작성하기]() | /post/:QuestionIdx | 
 | Detail | DELETE | [해당 게시글 삭제하기](https://github.com/Soptkathon-27th-nalul/nalul-Server-release/wiki/%ED%95%B4%EB%8B%B9-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0) | /detail/:category/:postIdx| 
 
