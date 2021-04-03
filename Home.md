@@ -21,5 +21,5 @@ uuid 전송해서 가입 / 로그인
 | Album | GET | [부위 전체 게시물 받기](https://github.com/Soptkathon-27th-nalul/nalul-Server-release/wiki/%EB%B6%80%EC%9C%84-%EC%A0%84%EC%B2%B4-%EA%B2%8C%EC%8B%9C%EB%AC%BC-%EB%B0%9B%EA%B8%B0) | /album/:category| 
 | Post | GET | [새 게시글 질문 받기]() | /post/:category | 
 | Post | POST | [새 게시글 작성하기](https://github.com/Soptkathon-27th-nalul/nalul-Server-release/wiki/%EC%83%88-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0) | /post/:QuestionIdx | 
-| Detail | DELETE | [해당 게시글 삭제하기](https://github.com/Soptkathon-27th-nalul/nalul-Server-release/wiki/%ED%95%B4%EB%8B%B9-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0) | /album/:PostIdx| 
+| Album | DELETE | [해당 게시글 삭제하기](https://github.com/Soptkathon-27th-nalul/nalul-Server-release/wiki/%ED%95%B4%EB%8B%B9-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0) | /album/:PostIdx| 
 
